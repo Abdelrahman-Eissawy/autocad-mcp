@@ -1,0 +1,7 @@
+[project]
+name = "autocad-mcp"
+version = "0.1.0"
+description = "MCP server that lets Claude draw floor plans in a running AutoCAD (Windows, COM API)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp[cli]", "pywin32", "shapely"]
